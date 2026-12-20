@@ -6,6 +6,8 @@ const Discard noop = "noop"
 
 func (n noop) Named(string) Logger { return n }
 
+func (n noop) Name() string { return "" }
+
 func (n noop) SetLevel(Level) {}
 
 func (n noop) Leveled(Level) Logger { return n }
