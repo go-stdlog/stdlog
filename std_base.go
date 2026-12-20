@@ -42,6 +42,8 @@ func (s *stdBase) Named(name string) Logger {
 	return n
 }
 
+func (s *stdBase) Name() string { return s.name }
+
 func (s *stdBase) Skipping(count uint) Logger {
 	n := s.dup()
 	n.stackSkip = count

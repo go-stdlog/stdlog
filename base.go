@@ -46,6 +46,10 @@ type Logger interface {
 	// followed by the provided name.
 	Named(name string) Logger
 
+	// Name returns the full name of the current logger. If no name was
+	// attributed up to the moment of the call, an empty string is returned.
+	Name() string
+
 	// SetLevel sets the logger level.
 	SetLevel(level Level)
 
